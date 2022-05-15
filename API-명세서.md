@@ -2,7 +2,7 @@
 |---|---|---|---|
 |회원가입|POST|/user/signup|{ "user_id": "test", <br> "pw": "1234!@#$a",  <br> "user_name": "yamyam"}|
 |로그인|POST|/user/signin|{"user_id": "test", <br>"pw": "12341234"}
-|토큰 인증|POST|/user/auth|eyJhbGciOiJIUzI1NiJ9<br>.eyJleHAiOjE2Mzk5MzIxNTIsImlhdCI6MTYz<br>OTkyODU1MiwidXNlcl9pZCI6InRlc3QzIn0<br>.YxUMqdF37vZBjaL0v_qoID8uj82KdNIJrQKZ8SpFkSQ|
+|토큰 인증|POST|/user/auth|eyJhbGciOiJIUzI1NiJ9.<br>eyJleHAiOjE2Mzk5MzIxNTIsIm<br>lhdCI6MTYzOTkyODU1MiwidXNlc<br>l9pZCI6InRlc3QzIn0.YxUMqdF3<br>7vZBjaL0v_qoID8uj82KdNIJrQKZ8SpFkSQ|
 |회원탈퇴|PATCH|/user/{user_name}/delete||
 |닉네임 수정|PATCH|/user/{user_name}/edit/name|yamyam|
 |카페 등록|PATCH|/cafe|{"cafe_name": "펠른",<br>"addr": "서울 마포구 성미산로22길 18 A'동 1층 펠른"}|
