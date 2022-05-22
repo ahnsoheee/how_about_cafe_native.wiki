@@ -11,3 +11,4 @@
 |카페 리뷰 조회|GET|/cafe/{cafe_id}/review||
 |내가 쓴 리뷰 조회|GET|/review?user_id={user_id}||
 |리뷰 삭제|PATCH|/review/{review_id}/delete||
+|리뷰 조회|GET|/review/{review_id}||
